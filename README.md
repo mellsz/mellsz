@@ -17,9 +17,7 @@
   <img src="https://img.shields.io/badge/Email-211632?style=for-the-badge&logo=gmail&logoColor=C4B5FD"/>
 </a>
 
-<br><br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:7C3AED,100:0D1117&height=2"/>
 
 </div>
 

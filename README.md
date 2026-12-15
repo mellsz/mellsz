@@ -1,174 +1,131 @@
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=36&duration=2500&pause=3000&color=A78BFA&center=true&vCenter=true&width=500&height=65&lines=Mell+Vieira." alt="Mell Vieira"/>
+# Olá 👋, eu sou a Mell
 
-<h3>Full-Stack Developer · Founder at Lesco</h3>
+**Desenvolvedora Full-Stack | Fundadora da Lesco | Ciência da Computação - UNIFAL-MG**
 
-<p>Computer Science Student @ UNIFAL-MG, Brazil</p>
+Estudante de Ciência da Computação · Desenvolvendo aplicações web, APIs e produtos digitais · Brasil
 
-<a href="https://lesco.tech/">
-  <img src="https://img.shields.io/badge/Lesco-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+<br>
+
 <a href="https://www.linkedin.com/in/mell-dias-vieira-704055361">
-  <img src="https://img.shields.io/badge/LinkedIn-211632?style=for-the-badge&logo=linkedin&logoColor=C4B5FD"/>
-</a>
-<a href="mailto:melldivieira@gmail.com">
-  <img src="https://img.shields.io/badge/Email-211632?style=for-the-badge&logo=gmail&logoColor=C4B5FD"/>
-</a>
-
-
-
-</div>
-
-## ✦ About me
-
-I'm a Full-Stack Developer, Computer Science student at **UNIFAL-MG** and founder of **Lesco**.
-
-I develop web applications, APIs and digital products, with a particular interest in software engineering, scalable systems and user experience.
-
-> Currently exploring Software Architecture, Cloud Computing and Artificial Intelligence.
-
-<br>
-
-## 💜 Building Lesco
-
-### [Lesco](https://lesco.tech/) `Founder` `Software Developer`
-
-A software company focused on building digital solutions for businesses.
-
-From initial concepts to implementation, I work on the development of custom software, web applications and digital products.
-
-| | |
-| :--- | :--- |
-| **Development** | Websites, Web Apps & Custom Systems |
-| **Product** | Digital Experiences & Software Solutions |
-| **Website** | [lesco.tech](https://lesco.tech/) |
-
-<a href="https://lesco.tech/">
-  <img src="https://img.shields.io/badge/Explore_Lesco-7C3AED?style=flat-square&logo=vercel&logoColor=white"/>
-</a>
-
-<br>
-
-## ⚡ Tech Stack
-
-**Frontend**
-
-<img height="42" src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,angular,tailwind&theme=dark" alt="Frontend"/>
-
-**Backend & Databases**
-
-<img height="42" src="https://skillicons.dev/icons?i=nodejs,python,cs,dotnet,mysql&theme=dark" alt="Backend"/>
-
-**Programming Languages**
-
-<img height="42" src="https://skillicons.dev/icons?i=c,cpp&theme=dark" alt="Programming Languages"/>
-
-**Cloud & Development Tools**
-
-<img height="42" src="https://skillicons.dev/icons?i=aws,git,github,vscode,linux,wordpress&theme=dark" alt="Cloud and Tools"/>
-
-<br>
-
-## 🚀 Selected Projects
-
-### 🎮 [RetroGames](https://github.com/mellsz/RetroGames) `Full-Stack` `Academic Project`
-
-A retro gaming e-commerce platform combining a nostalgic arcade-inspired interface with modern software architecture.
-
-Designed around a layered REST API, product catalog, shopping cart, order management and administrative features.
-
-| | |
-| :--- | :--- |
-| **Frontend** | React · Vite |
-| **Backend** | C# · ASP.NET Core · .NET |
-| **Database** | MySQL |
-| **Architecture** | Controller · Service · Repository |
-| **Repository** | [mellsz/RetroGames](https://github.com/mellsz/RetroGames) |
-
-<br>
-
-## ✦ Experience & Community
-
-### Brazilian Geography Olympiad — OBG
-
-`Web Development` `Technical Support`
-
-Website development and maintenance, WordPress management, responsive interfaces, technical support and user experience improvements.
-
----
-
-### Academic Cloud Computing League — LACEN
-
-`Director of Application Engineering & Community Operations`
-
-Contributing to academic projects and technical initiatives focused on Cloud Computing, Artificial Intelligence and Software Engineering.
-
----
-
-### AWS Student Builder Group — UNIFAL-MG
-
-`Core Team Member`
-
-Organizing technical events, workshops and community initiatives focused on AWS and cloud technologies.
-
-<br>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img
-  height="175"
-  src="https://github-readme-stats-fast.vercel.app/api?username=mellsz&show_icons=true&include_all_commits=true&locale=en&title_color=C4B5FD&text_color=E6EDF3&icon_color=A78BFA&ring_color=8B5CF6&border_color=6D28D9&bg_color=135,0D1117,181126&border_radius=12&custom_title=GitHub%20Overview"
-  alt="GitHub Stats"
-/>
-&nbsp;
-<img
-  height="175"
-  src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mellsz&layout=compact&langs_count=6&locale=en&title_color=C4B5FD&text_color=E6EDF3&border_color=6D28D9&bg_color=135,0D1117,181126&border_radius=12&custom_title=Most%20Used%20Languages"
-  alt="Most Used Languages"
-/>
-
-</div>
-
-<br><br>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/mellsz/mellsz/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-### Let's connect.
-
-<sub>Always learning, building and exploring what's next.</sub>
-
-<br><br>
-
-<a href="https://lesco.tech/">
-  <img src="https://img.shields.io/badge/Website-lesco.tech-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://github.com/mellsz">
-  <img src="https://img.shields.io/badge/GitHub-mellsz-211632?style=for-the-badge&logo=github&logoColor=C4B5FD"/>
+  <img src="https://img.shields.io/badge/Repositórios-171515?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+<a href="https://lesco.tech/">
+  <img src="https://img.shields.io/badge/Lesco-20C997?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 👩‍💻 Sobre mim
+
+- 🎓 Estudante de **Ciência da Computação** na **UNIFAL-MG**
+- 💼 Fundadora da **[Lesco](https://lesco.tech/)**, com foco em soluções digitais e produtos web
+- 🌐 Desenvolvo **sites, aplicações web, APIs e sistemas personalizados**
+- ☁️ Estudando **Arquitetura de Software, Cloud Computing e Inteligência Artificial**
+- 🚀 Interesse especial em **engenharia de software, back-end, sistemas escaláveis e experiência do usuário**
+- 📫 Contato pelo [LinkedIn](https://www.linkedin.com/in/mell-dias-vieira-704055361)
+
+---
+
+## 🛠 Tecnologias que uso hoje
+
+### Front-end
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+</p>
+
+### Back-end e bancos de dados
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
+
+### Cloud, DevOps e ferramentas
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
+
+---
+
+## 🚀 Projetos
+
+**[RetroGames](https://github.com/mellsz/RetroGames)**  
+<sub>Projeto Acadêmico · Full-Stack · E-commerce</sub>
+
+Plataforma de e-commerce de jogos retrô com interface inspirada em arcades, API REST em camadas, autenticação, gerenciamento de pedidos, funcionalidades administrativas e testes unitários.
+
+`React` `Vite` `C#` `ASP.NET Core` `MySQL` `xUnit`
+
+[Repositório](https://github.com/mellsz/RetroGames) · [Aplicação](https://retrogames.lesco.tech/)
+
+
+## 💼 Experiência e comunidade
+
+**Olimpíada Brasileira de Geografia — OBG**  
+<sub>Bolsista de Extensão · Desenvolvimento Web e Suporte Técnico</sub>
+
+Desenvolvimento e manutenção do site institucional, gerenciamento em WordPress, suporte técnico e melhorias de usabilidade e responsividade.
+
+**Liga Acadêmica de Computação em Nuvem — LACEN**  
+<sub>Diretora de Engenharia de Aplicação e Operações</sub>
+
+Desenvolvimento de iniciativas e projetos acadêmicos voltados à computação em nuvem, inteligência artificial e engenharia de software.
+
+**AWS Student Builder Group — UNIFAL-MG**  
+<sub>Diretora de Comunicação e Eventos · Core Team</sub>
+
+Organização de eventos técnicos, workshops, trilhas de aprendizado e iniciativas voltadas à comunidade e ao ecossistema AWS.
+
+## 📊 Estatísticas
+
+<div align="center">
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=mellsz&show_icons=true&theme=github_dark&hide_border=true" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mellsz&layout=compact&theme=github_dark&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Vamos nos conectar?
+
 <a href="https://www.linkedin.com/in/mell-dias-vieira-704055361">
-  <img src="https://img.shields.io/badge/LinkedIn-Mell_Vieira-211632?style=for-the-badge&logo=linkedin&logoColor=C4B5FD"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
-<br><br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4C1D95,100:7C3AED&height=85&section=footer"/>
+<a href="https://github.com/mellsz">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="mailto:melldivieira@gmail.com">
+  <img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
